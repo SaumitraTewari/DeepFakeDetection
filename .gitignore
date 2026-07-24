@@ -1,5 +1,4 @@
 .deepenv
-data
 pipeline_log.log
 .python-version
 pyproject.toml
